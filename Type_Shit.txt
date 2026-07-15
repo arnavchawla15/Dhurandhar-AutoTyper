@@ -1,0 +1,30 @@
+Dhurandhar-autotyper-heheheheheproject2026-NGIS
+
+So the flow is:
+
+Transfer both files to your MacBook
+Run build.sh once
+Share the dist/TypeFlow file to your friends/buyers — that's the finished app, no Python or Terminal needed on their end
+
+1. Open Terminal (search "Terminal" in Spotlight with Cmd+Space)
+2. Navigate to where you saved the files:
+
+cd ~/Downloads/autotyper_app
+
+3. Run the build script:
+
+chmod +x build.sh
+./build.sh
+```
+
+**4. Find your app:**
+```
+autotyper_app/
+  └── dist/
+        └── TypeFlow   ← your built app is here
+Double-click it to run!
+
+5. First launch — macOS will likely block it:
+
+Go to System Settings → Privacy & Security → scroll down → click "Open Anyway"
+Also go to System Settings → Privacy & Security → Accessibility → add TypeFlow (or Terminal) and toggle it on
